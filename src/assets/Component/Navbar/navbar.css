@@ -1,0 +1,73 @@
+.navbar {
+    display: flex;
+    justify-content: space-around;
+     position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    align-items: center;
+    background-color:#f7f7f7;
+    height: 100px;
+    border-bottom: #1fa0d9 solid 15px; 
+    box-shadow: 2px 2px 10px #1fa0d9;
+   
+
+}
+.navbar img{
+    width: 200px;
+}
+
+ul {
+    display: flex;
+    gap: 50px;
+    color: blue;
+     transition: background-color is ease-out,transform is ease-out;
+
+}
+ul :hover{
+    color: #1fa0d9;
+    transform: scale(1.2);
+}
+
+li {
+    list-style-type: none;
+    font-size: 17px;
+    
+    
+}
+
+  a {
+    color:#1fa0d9;
+    text-decoration: none;
+    transition: background-color is ease-out,transform is ease-out;
+}
+
+  a:hover {
+color: #1fa0d9;
+     transform: scale(1.2);
+     font-size: 19px;
+}
+
+
+.button-up{
+   
+background-color:#1fa0d9 ;
+border-radius: 20px;
+color: white;
+border: none;
+cursor: pointer;
+width: 100px;
+height: 30px;
+font-size: 15px;
+cursor: pointer;
+align-items: center;
+transition: background-color is ease-out,transform is ease-out;
+
+}
+
+
+.button-up:hover{
+    background-color: #1fa0d9;
+    color: white;
+    transform: scale(1.3);
+}

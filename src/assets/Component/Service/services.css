@@ -1,0 +1,109 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif; ;
+
+margin-top: 100px;}
+.service-container{
+    display: flex;
+    flex-direction: column;
+}
+.services-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+}
+.services-title h1{
+    font-size: 35px;
+    margin: 20px,0;
+    
+}
+.services-title span{
+    color: #0796d6;
+}
+.service-card{
+     display: flex;
+flex-direction: row;
+justify-content:center;
+    gap: 28px;
+    margin-bottom: 40px;
+    text-align: center;
+} 
+.service-card-item{
+    
+     border-bottom: 16px solid #0796d6;
+    border-radius: 14px;
+    border-top: 8px solid #0796d6;
+    box-shadow: 2px 2px 8px #0796d6;
+    box-sizing: border-box;
+    opacity: 1;
+    padding: 20px 40px 50px;
+    transition: 1s;
+    width: 300px;
+    height: 400px;
+    transition: width 2s, height 2s,background-color 2s, transform;
+
+     
+}
+.service-card-item:hover{
+     width:301px ;
+    height: 401px;
+    background-color: white;
+    transform: scale(1.1); 
+}
+.service-card-2{
+      display: flex;
+flex-direction: row;
+justify-content:center;
+    gap: 28px;
+    margin-bottom: 40px;
+    text-align: center; 
+}
+.service-card-item h3{
+     font-size: 24px; 
+}
+.service-card-item h2{
+     font-size: 24px;
+    margin: 20px,0; 
+}
+.service-card-item p{
+     font-size: 16px;
+    line-height: 1.5; 
+}
+.service-card-item p span{
+     color: #0796d6; 
+}
+.industry-section{
+ padding-bottom: 40px;
+} 
+.industry-section h1{
+     text-align: center;
+    font-size: 40px;
+    margin: 0px; 
+}
+.industry-section h1 span{
+     color: #0796d6; 
+}
+.industry-section p{
+     text-align: center;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 20px 0; 
+}
+.industry-img{
+        background-color: #f7f7f7;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-around;
+    gap: 28px;
+    padding: 16px;
+    text-align: center; 
+}
+.industry-img img{
+     width: 200px;
+    height: 200px; 
+} 
+.industry-img h4{
+    font-size: 15px;
+    font-weight: bolder;
+}
